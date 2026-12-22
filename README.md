@@ -1,12 +1,17 @@
 # Hi, I'm Mohammad Arafat 👋
 
-Video editor & YouTuber (**Arafat Quest**) from Bangladesh.
+I'm a developer from Bangladesh building free, open-source software for ordinary people.
 
-I make videos, and I'm building **EVP Media** — a free, open-source media player for everyone. Coming soon.
+## 🚀 What I'm building
 
-## Find me
+**EVP Media** — a free, open-source media player designed to solve everyday playback problems simply and reliably. Coming soon.
 
-- 🎬 YouTube: [Arafat Quest](https://www.youtube.com/@arafatQuest)
-- 🌐 Portfolio: [arafatquest.pages.dev](https://arafatquest.pages.dev/)
+## 💡 What I care about
 
-![YouTube](https://img.shields.io/badge/YouTube-Arafat%20Quest-red?logo=youtube&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-arafatquest.pages.dev-blue)
+- **Simple tools** that anyone can use
+- **Solving real problems** people face every day
+- **Open source for everyone** — free to use, study, share, and improve
+
+## 🤝 Let's collaborate
+
+I'm always interested in connecting with other developers and open-source contributors. If you're building tools that help everyday people, or you'd like to collaborate on open-source software, feel free to reach out here on GitHub.
