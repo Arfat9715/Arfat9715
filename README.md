@@ -1,3 +1,7 @@
+![Mohammad Arafat — Developer from Bangladesh](banner.png)
+
+![Open Source](https://img.shields.io/badge/Open%20Source-Yes-brightgreen) ![Free for everyone](https://img.shields.io/badge/Free-for%20everyone-blue) ![EVP Media](https://img.shields.io/badge/EVP%20Media-Coming%20soon-purple) ![Bangladesh](https://img.shields.io/badge/Bangladesh-Developer-green)
+
 # Hi, I'm Mohammad Arafat 👋
 
 I'm a developer from Bangladesh building free, open-source software for ordinary people.
