@@ -59,6 +59,5 @@ My free, open-source media player — a clean, modern playback experience for ev
 
 ⭐ If you like my work, a star on a project means a lot. Issues, ideas, and contributions are always welcome!
 
-<sub>PIP BAR is a GPL-3.0 fork of <a href="https://github.com/fursonek/smooth">fursonek/smooth</a>, with my own name, logo, and added features.</sub>
 
 </div>
