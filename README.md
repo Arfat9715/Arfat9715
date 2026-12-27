@@ -17,7 +17,7 @@ My open-source work is desktop software for Windows and a media player for every
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Arfat9715/pip-bar"><img src="https://raw.githubusercontent.com/Arfat9715/pip-bar/main/docs/images/pipbar-social-preview.png" width="100%" alt="PIP BAR, a Liquid Glass floating taskbar for Windows 11"/></a>
+      <a href="https://github.com/Arfat9715/pip-bar"><img src="https://raw.githubusercontent.com/Arfat9715/pip-bar/main/docs/images/pipbar-demo.svg" width="100%" alt="PIP BAR, a Liquid Glass floating taskbar for Windows 11"/></a>
       <h3><a href="https://github.com/Arfat9715/pip-bar">PIP BAR</a></h3>
       <p>A Liquid Glass floating taskbar for Windows 11. Floating glass islands, a custom Start menu with search, Alt+Tab switcher, live window previews, media controls, quick settings, system stats, and a background-apps manager. <a href="https://github.com/Arfat9715/pip-bar/releases/latest">Download</a></p>
       <p><sub><b>Rust</b> · Windows 11 · Liquid Glass / glassmorphism</sub></p>
