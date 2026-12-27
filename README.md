@@ -1,11 +1,11 @@
 <p align="center">
-  <a href="https://github.com/Arfat9715/pip-bar"><img src="https://raw.githubusercontent.com/Arfat9715/pip-bar/main/docs/images/banner.webp" alt="Mohammad Arafat, developer from Bangladesh. Free open-source software for everyone." width="100%"/></a>
+  <a href="https://github.com/Arfat9715/pip-bar"><img src="https://raw.githubusercontent.com/Arfat9715/pip-bar/main/docs/images/pipbar-social-preview.png" alt="Mohammad Arafat, developer from Bangladesh. Free open-source software for everyone." width="100%"/></a>
 </p>
 
 <p align="center">
-  <a href="https://evp-media.pages.dev/"><img src="https://img.shields.io/badge/Website-evp--media.pages.dev-111111?style=flat-square" alt="Website: evp-media.pages.dev" height="36"/></a>
-  <a href="https://github.com/Arfat9715/pip-bar/releases/latest"><img src="https://img.shields.io/badge/Download-PIP%20BAR-111111?style=flat-square" alt="Download PIP BAR" height="36"/></a>
-  <a href="https://github.com/Arfat9715?tab=repositories"><img src="https://img.shields.io/badge/Projects-GitHub-111111?style=flat-square&logo=github&logoColor=white" alt="Projects on GitHub" height="36"/></a>
+  <a href="https://evp-media.pages.dev/"><img src="https://img.shields.io/badge/Website-111111?style=flat-square&labelColor=111111" alt="Website: evp-media.pages.dev" height="36"/></a>
+  <a href="https://github.com/Arfat9715/pip-bar/releases/latest"><img src="https://img.shields.io/badge/Download%20PIP%20BAR-111111?style=flat-square&labelColor=111111" alt="Download PIP BAR" height="36"/></a>
+  <a href="https://github.com/Arfat9715?tab=repositories"><img src="https://img.shields.io/badge/Projects-111111?style=flat-square&labelColor=111111&logo=github&logoColor=white" alt="Projects on GitHub" height="36"/></a>
 </p>
 
 I'm Mohammad Arafat, a developer from Bangladesh building free, open-source software for everyone. I rethink familiar software and ship it end to end: design, code, and release.
@@ -17,7 +17,7 @@ My open-source work is desktop software for Windows and a media player for every
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Arfat9715/pip-bar"><img src="https://raw.githubusercontent.com/Arfat9715/pip-bar/main/docs/images/banner.webp" width="100%" alt="PIP BAR, a Liquid Glass floating taskbar for Windows 11"/></a>
+      <a href="https://github.com/Arfat9715/pip-bar"><img src="https://raw.githubusercontent.com/Arfat9715/pip-bar/main/docs/images/pipbar-social-preview.png" width="100%" alt="PIP BAR, a Liquid Glass floating taskbar for Windows 11"/></a>
       <h3><a href="https://github.com/Arfat9715/pip-bar">PIP BAR</a></h3>
       <p>A Liquid Glass floating taskbar for Windows 11. Floating glass islands, a custom Start menu with search, Alt+Tab switcher, live window previews, media controls, quick settings, system stats, and a background-apps manager. <a href="https://github.com/Arfat9715/pip-bar/releases/latest">Download</a></p>
       <p><sub><b>Rust</b> · Windows 11 · Liquid Glass / glassmorphism</sub></p>
@@ -35,11 +35,11 @@ My open-source work is desktop software for Windows and a media player for every
 
 <table>
   <tr>
-    <td width="64" align="center"><b>BN</b></td>
+    <td width="64" align="center"><img src="https://skillicons.dev/icons?i=html" width="36" height="36" alt=""/></td>
     <td width="782"><b><a href="https://github.com/Arfat9715/bengali-portfolio-website-template">bengali-portfolio-website-template</a></b><br>A free Bengali/English portfolio website template. Plain HTML, CSS &amp; JavaScript, no build step, deployable free on GitHub Pages.</td>
   </tr>
   <tr>
-    <td width="64" align="center"><b>EC</b></td>
+    <td width="64" align="center"><img src="https://skillicons.dev/icons?i=ts" width="36" height="36" alt=""/></td>
     <td width="782"><b><a href="https://github.com/Arfat9715/E-commerce-for-clint">E-commerce-for-clint</a></b><br>An e-commerce website project.</td>
   </tr>
 </table>
