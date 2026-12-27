@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/Arfat9715/pip-bar"><img src="https://raw.githubusercontent.com/Arfat9715/pip-bar/main/docs/images/pipbar-social-preview.png" alt="Mohammad Arafat, developer from Bangladesh. Free open-source software for everyone." width="100%"/></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Mohammad Arafat, developer from Bangladesh. Free open-source software for everyone." width="100%"/></picture>
 </p>
 
 <p align="center">
