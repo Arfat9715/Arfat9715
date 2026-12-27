@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-dark.svg" alt="Mohammad Arafat, developer from Bangladesh. Free open-source software for everyone." width="100%"/>
+  <img src="assets/banner-black-v2.svg" alt="Mohammad Arafat, developer from Bangladesh. Free open-source software for everyone." width="100%"/>
 </p>
 
 <p align="center">
