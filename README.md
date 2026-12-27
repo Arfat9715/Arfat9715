@@ -16,17 +16,23 @@ My open-source work is desktop software for Windows and a media player for every
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/Arfat9715/pip-bar"><img src="https://raw.githubusercontent.com/Arfat9715/pip-bar/main/docs/images/pipbar-demo.svg" width="100%" alt="PIP BAR, a Liquid Glass floating taskbar for Windows 11"/></a>
       <h3><a href="https://github.com/Arfat9715/pip-bar">PIP BAR</a></h3>
       <p>A Liquid Glass floating taskbar for Windows 11. Floating glass islands, a custom Start menu with search, Alt+Tab switcher, live window previews, media controls, quick settings, system stats, and a background-apps manager. <a href="https://github.com/Arfat9715/pip-bar/releases/latest">Download</a></p>
       <p><sub><b>Rust</b> · Windows 11 · Liquid Glass / glassmorphism</sub></p>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/Arfat9715/evp-media"><img src="https://raw.githubusercontent.com/Arfat9715/evp-media/main/assets/evp-media-demo.svg" width="100%" alt="EVP Media, a free open-source media player"/></a>
       <h3><a href="https://github.com/Arfat9715/evp-media">EVP Media</a></h3>
       <p>A free, open-source media player for everyday video problems: dual audio, subtitle sync, dialogue boost, and per-file memory, with a clean modern playback experience. <a href="https://github.com/Arfat9715/evp-media/releases/latest">Download</a> or visit the <a href="https://evp-media.pages.dev/">website</a>.</p>
       <p><sub><b>TypeScript</b> · Windows, macOS, Linux, Android, iPhone &amp; web · MIT</sub></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Arfat9715/pip-menu"><img src="https://raw.githubusercontent.com/Arfat9715/pip-menu/main/docs/images/pipmenu-demo.svg" width="100%" alt="PIP MENU, a Liquid Glass desktop right-click menu for Windows"/></a>
+      <h3><a href="https://github.com/Arfat9715/pip-menu">PIP MENU</a></h3>
+      <p>A Liquid Glass replacement for the Windows desktop right-click menu. Floating glass islands with live search, quick tiles, pinned apps, wallpaper tools and system actions. <a href="https://github.com/Arfat9715/pip-menu/releases/latest">Download</a></p>
+      <p><sub><b>Rust</b> · Windows · Liquid Glass / glassmorphism · GPL-3.0</sub></p>
     </td>
   </tr>
 </table>
