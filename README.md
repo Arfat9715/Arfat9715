@@ -57,7 +57,7 @@ Rust first for desktop, but I pick the tool that fits the job.
 <table>
   <tr>
     <td width="190"><b>Languages</b></td>
-    <td width="656"><img src="https://skillicons.dev/icons?i=rust,ts,js,html,css" height="36" alt="Rust, TypeScript, JavaScript, HTML, CSS"/></td>
+    <td width="656"><img src="https://skillicons.dev/icons?i=rust,cpp,ts,js,html,css" height="36" alt="Rust, C++, TypeScript, JavaScript, HTML, CSS"/></td>
   </tr>
   <tr>
     <td width="190"><b>Desktop &amp; UI</b></td>
