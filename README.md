@@ -1,63 +1,66 @@
-<div align="center">
-  <img src="banner.png" alt="Mohammad Arafat — developer banner" width="100%"/>
+<p align="center">
+  <img src="banner.png" alt="Mohammad Arafat, developer from Bangladesh. Free open-source software for everyone." width="100%"/>
+</p>
 
-  # Hi, I'm Arfat 👋
+<p align="center">
+  <a href="https://evp-media.pages.dev/"><img src="https://img.shields.io/badge/EVP%20Media-Website-f97316?style=for-the-badge" alt="EVP Media website" height="36"/></a>
+  <a href="https://github.com/Arfat9715/pip-bar/releases/latest"><img src="https://img.shields.io/badge/PIP%20BAR-Download-0067c0?style=for-the-badge" alt="Download PIP BAR" height="36"/></a>
+  <a href="https://github.com/Arfat9715?tab=repositories"><img src="https://img.shields.io/badge/All%20Projects-GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="All projects on GitHub" height="36"/></a>
+</p>
 
-  **Developer from Bangladesh building free, open-source software for everyone.**
+I'm **Mohammad Arafat**, a developer from Bangladesh building free, open-source software for everyone. I rethink familiar software — a taskbar that floats as glass islands, a media player that fixes everyday video problems — and turn ideas into real tools people can download, use, and improve.
 
-  ![Open Source](https://img.shields.io/badge/Open%20Source-Free%20for%20everyone-2ea44f?style=for-the-badge)
-  ![Bangladesh Developer](https://img.shields.io/badge/Bangladesh-Developer-006a4e?style=for-the-badge)
-  ![Rust](https://img.shields.io/badge/Rust-Windows%2011-dea584?style=for-the-badge&logo=rust&logoColor=white)
-</div>
+## Open source
 
-I build open-source software and modern user experiences — from Windows desktop customization to media players and web projects. I like taking an idea, designing how it should feel, and turning it into something real that people can download, use, and improve.
-
-## About me
-
-- 🪟 I explore new ways to customize and improve the Windows desktop experience.
-- 🎨 I care about clean, modern UI — glass effects, smooth motion, and interfaces that feel alive.
-- 🛠️ I build practical tools, not just demos: if I make it, I want it to work well every day.
-- 🌐 I also create web projects, including Bengali-language and e-commerce experiences.
-- 🤝 I believe in open source — sharing code so others can learn from it, use it, and build on it.
-
-## What I innovate
-
-My work is about rethinking familiar software. A taskbar doesn't have to be a plain strip at the bottom of the screen — it can float as beautiful glass islands. A media player doesn't have to feel dated — it can be fast, clean, and enjoyable. I experiment with design, performance, and small details that make everyday software feel new again.
-
-## Featured projects
-
-### 🫧 [PIP BAR](https://github.com/Arfat9715/pip-bar)
-A Liquid Glass floating taskbar for Windows 11, built in Rust. Floating glass islands, a custom Start menu with search, live window previews, media controls, quick settings, system stats, and a background-apps manager — a free, open-source alternative to the default Windows taskbar.
-
-[⬇️ Download the latest release](https://github.com/Arfat9715/pip-bar/releases/latest)
-
-### 🎬 [EVP Media](https://github.com/Arfat9715/evp-media)
-My free, open-source media player — a clean, modern playback experience for everyday video problems, built for everyone.
-
-[🌐 Visit the EVP Media website](https://evp-media.pages.dev/)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Arfat9715/pip-bar"><img src="https://raw.githubusercontent.com/Arfat9715/pip-bar/main/docs/images/banner.webp" width="100%" alt="PIP BAR, a Liquid Glass floating taskbar for Windows 11"/></a>
+      <h3>🫧 <a href="https://github.com/Arfat9715/pip-bar">PIP BAR</a></h3>
+      <p>A Liquid Glass floating taskbar for Windows 11. Floating glass islands, a custom Start menu with search, Alt+Tab switcher, live window previews, media controls, quick settings, system stats, and a background-apps manager. <a href="https://github.com/Arfat9715/pip-bar/releases/latest">Download</a></p>
+      <p><sub><b>Rust</b> · Windows 11 · Liquid Glass / glassmorphism</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Arfat9715/evp-media"><img src="https://raw.githubusercontent.com/Arfat9715/evp-media/main/assets/banner.png" width="100%" alt="EVP Media, a free open-source media player"/></a>
+      <h3>🎬 <a href="https://github.com/Arfat9715/evp-media">EVP Media</a></h3>
+      <p>A free, open-source media player for everyday video problems — dual audio, subtitle sync, dialogue boost, and per-file memory, with a clean modern playback experience. <a href="https://evp-media.pages.dev/">Website</a> · <a href="https://github.com/Arfat9715/evp-media/releases/latest">Download</a></p>
+      <p><sub><b>TypeScript</b> · Windows, macOS, Linux, Android, iPhone &amp; web · MIT</sub></p>
+    </td>
+  </tr>
+</table>
 
 ## More projects
 
-- **[bengali-portfolio-website-template](https://github.com/Arfat9715/bengali-portfolio-website-template)** — a free Bengali/English portfolio website template anyone can use
-- **[E-commerce-for-clint](https://github.com/Arfat9715/E-commerce-for-clint)** — an e-commerce website project
+<table>
+  <tr>
+    <td width="64" align="center">🇧🇩</td>
+    <td width="782"><b><a href="https://github.com/Arfat9715/bengali-portfolio-website-template">bengali-portfolio-website-template</a></b><br>A free Bengali/English portfolio website template — plain HTML, CSS &amp; JavaScript, no build step. Anyone can use it and deploy free on GitHub Pages.</td>
+  </tr>
+  <tr>
+    <td width="64" align="center">🛒</td>
+    <td width="782"><b><a href="https://github.com/Arfat9715/E-commerce-for-clint">E-commerce-for-clint</a></b><br>An e-commerce website project.</td>
+  </tr>
+</table>
 
-## Tech I work with
+## Stack
 
-<div align="center">
-
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white)
-![Windows 11](https://img.shields.io/badge/Windows%2011-0067c0?style=flat-square&logo=windows&logoColor=white)
-![Liquid Glass](https://img.shields.io/badge/Liquid%20Glass-glassmorphism-7c5cff?style=flat-square)
-
-</div>
+<table>
+  <tr>
+    <td width="190"><b>Languages</b></td>
+    <td width="656"><img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"/> <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white" alt="CSS"/> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/></td>
+  </tr>
+  <tr>
+    <td width="190"><b>Desktop &amp; UI</b></td>
+    <td width="656">Windows 11, Win32, Liquid Glass / glassmorphism, UI/UX design</td>
+  </tr>
+  <tr>
+    <td width="190"><b>Tools</b></td>
+    <td width="656">Git, GitHub, Cloudflare Pages</td>
+  </tr>
+</table>
 
 ---
 
-<div align="center">
-
-⭐ If you like my work, a star on a project means a lot. Issues, ideas, and contributions are always welcome!
-
-
-</div>
+<p align="center">
+  ⭐ If you like my work, a star on a project means a lot. Issues, ideas, and contributions are always welcome!
+</p>
