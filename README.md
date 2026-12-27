@@ -23,7 +23,7 @@ My open-source work is desktop software for Windows and a media player for every
       <p><sub><b>Rust</b> · Windows 11 · Liquid Glass / glassmorphism</sub></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Arfat9715/evp-media"><img src="https://raw.githubusercontent.com/Arfat9715/evp-media/main/assets/banner.png" width="100%" alt="EVP Media, a free open-source media player"/></a>
+      <a href="https://github.com/Arfat9715/evp-media"><img src="https://raw.githubusercontent.com/Arfat9715/evp-media/main/assets/evp-media-demo.svg" width="100%" alt="EVP Media, a free open-source media player"/></a>
       <h3><a href="https://github.com/Arfat9715/evp-media">EVP Media</a></h3>
       <p>A free, open-source media player for everyday video problems: dual audio, subtitle sync, dialogue boost, and per-file memory, with a clean modern playback experience. <a href="https://github.com/Arfat9715/evp-media/releases/latest">Download</a> or visit the <a href="https://evp-media.pages.dev/">website</a>.</p>
       <p><sub><b>TypeScript</b> · Windows, macOS, Linux, Android, iPhone &amp; web · MIT</sub></p>
