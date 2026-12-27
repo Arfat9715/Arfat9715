@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/cfb8b0b3-24dc-4d9c-8fb5-b5c5c8fdbd6f" alt="Mohammad Arafat — developer banner" width="100%"/>
+  <img src="banner.png" alt="Mohammad Arafat — developer banner" width="100%"/>
 
   # Hi, I'm Arfat 👋
 
