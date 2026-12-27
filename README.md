@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/cfb8b0b3-24dc-4d9c-8fb5-b5c5c8fdbd6f" alt="banner" width="100%"/>
+</div>
+
 # Hi, I'm Arfat 👋
 
 I build open-source software and modern user experiences — from Windows desktop customization to media players and web projects. I like taking an idea, designing how it should feel, and turning it into something real that people can download, use, and improve.
