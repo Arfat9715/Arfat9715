@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://evp-media.pages.dev/"><img src="https://img.shields.io/badge/Website-111111?style=flat-square&labelColor=111111" alt="Website: evp-media.pages.dev" height="36"/></a>
+  <a href="https://arafat-developer.pages.dev/"><img src="https://img.shields.io/badge/Developer%20Website-0066FF?style=flat-square&labelColor=111111&logo=cloudflare&logoColor=white" alt="Developer Website: arafat-developer.pages.dev" height="36"/></a> <a href="https://evp-media.pages.dev/"><img src="https://img.shields.io/badge/Website-111111?style=flat-square&labelColor=111111" alt="Website: evp-media.pages.dev" height="36"/></a>
   <a href="https://github.com/Arfat9715/pip-bar/releases/latest"><img src="https://img.shields.io/badge/Download%20PIP%20BAR-111111?style=flat-square&labelColor=111111" alt="Download PIP BAR" height="36"/></a>
   <a href="https://github.com/Arfat9715?tab=repositories"><img src="https://img.shields.io/badge/Projects-111111?style=flat-square&labelColor=111111&logo=github&logoColor=white" alt="Projects on GitHub" height="36"/></a>
 </p>
