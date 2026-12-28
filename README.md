@@ -35,6 +35,14 @@ My open-source work is desktop software for Windows and a media player for every
       <p><sub><b>Rust</b> · Windows · Liquid Glass / glassmorphism · GPL-3.0</sub></p>
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Arfat9715/evp-media-ios"><img src="https://raw.githubusercontent.com/Arfat9715/evp-media-ios/main/docs/demo.gif" width="100%" alt="EVP Media for iPhone, a Liquid Glass video player for iPhone"/></a>
+      <h3><a href="https://github.com/Arfat9715/evp-media-ios">EVP Media for iPhone</a></h3>
+      <p>A free, open-source Liquid Glass video player for iPhone. Plays every format with dual-audio and subtitle control, gestures, and a library that finds all your videos automatically. <a href="https://github.com/Arfat9715/evp-media-ios/releases/tag/v0.03">Download v0.03</a></p>
+      <p><sub><b>Swift / SwiftUI</b> · iPhone · Liquid Glass · GPL-3.0</sub></p>
+    </td>
+  </tr>
 </table>
 
 ## More projects
