@@ -40,7 +40,7 @@ My open-source work is desktop software for Windows and a media player for every
       <a href="https://github.com/Arfat9715/evp-media-ios"><img src="https://raw.githubusercontent.com/Arfat9715/evp-media-ios/main/docs/demo.gif" width="100%" alt="EVP Media for iPhone, a Liquid Glass video player for iPhone"/></a>
       <h3><a href="https://github.com/Arfat9715/evp-media-ios">EVP Media for iPhone</a></h3>
       <p>A free, open-source Liquid Glass video player for iPhone. Plays every format with dual-audio and subtitle control, gestures, and a library that finds all your videos automatically. <a href="https://github.com/Arfat9715/evp-media-ios/releases/tag/v0.03">Download v0.03</a></p>
-      <p><sub><b>Swift / SwiftUI</b> · iPhone · Liquid Glass · GPL-3.0</sub></p>
+      <p><sub><b>Swift / SwiftUI</b> · iPhone · Liquid Glass · GPL-3.0</sub></p>     </td>     <td width="33%" valign="top">       <a href="https://github.com/Arfat9715/evp-media-android"><img src="https://raw.githubusercontent.com/Arfat9715/evp-media-android/main/docs/evp-media-android-header.gif" width="100%" alt="EVP Media for Android, a free open-source media player"/></a>       <h3><a href="https://github.com/Arfat9715/evp-media-android">EVP Media for Android</a></h3>       <p>A free, open-source media player for Android. Every format, dual audio and subtitles, with no ads and no tracking. <a href="https://github.com/Arfat9715/evp-media-android/releases/download/v0.04.1/EVP-Media-Android.apk">Download</a>.</p>       <p><sub><b>Android</b> · Android 8.0+ · libVLC · GPL-3.0</sub></p>
     </td>
   </tr>
 </table>
