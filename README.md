@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-black-v3.svg" alt="Mohammad Arafat, developer from Bangladesh. Free open-source software for everyone." width="100%"/>
+  <img src="https://raw.githubusercontent.com/Arfat9715/Arfat9715/main/assets/profile-banner.gif" alt="Mohammad Arafat, developer from Bangladesh. Free open-source software for everyone." width="100%"/>
 </p>
 
 <p align="center">
@@ -17,19 +17,19 @@ My open-source work is desktop software for Windows and a media player for every
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/Arfat9715/pip-bar"><img src="https://raw.githubusercontent.com/Arfat9715/pip-bar/main/docs/images/pipbar-demo.svg" width="100%" alt="PIP BAR, a Liquid Glass floating taskbar for Windows 11"/></a>
+      <a href="https://github.com/Arfat9715/pip-bar"><img src="https://raw.githubusercontent.com/Arfat9715/Arfat9715/main/assets/pip-bar-card.gif" width="100%" alt="PIP BAR, a Liquid Glass floating taskbar for Windows 11"/></a>
       <h3><a href="https://github.com/Arfat9715/pip-bar">PIP BAR</a></h3>
       <p>A Liquid Glass floating taskbar for Windows 11. Floating glass islands, a custom Start menu with search, Alt+Tab switcher, live window previews, media controls, quick settings, system stats, and a background-apps manager. <a href="https://github.com/Arfat9715/pip-bar/releases/latest">Download</a></p>
       <p><sub><b>Rust</b> · Windows 11 · Liquid Glass / glassmorphism</sub></p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/Arfat9715/evp-media"><img src="https://raw.githubusercontent.com/Arfat9715/evp-media/main/assets/evp-media-demo.svg" width="100%" alt="EVP Media, a free open-source media player"/></a>
+      <a href="https://github.com/Arfat9715/evp-media"><img src="https://raw.githubusercontent.com/Arfat9715/Arfat9715/main/assets/evp-media-card.gif" width="100%" alt="EVP Media, a free open-source media player"/></a>
       <h3><a href="https://github.com/Arfat9715/evp-media">EVP Media</a></h3>
       <p>A free, open-source media player for everyday video problems: dual audio, subtitle sync, dialogue boost, and per-file memory, with a clean modern playback experience. <a href="https://github.com/Arfat9715/evp-media/releases/latest">Download</a> or visit the <a href="https://evp-media.pages.dev/">website</a>.</p>
       <p><sub><b>TypeScript</b> · Windows, macOS, Linux, Android, iPhone &amp; web · MIT</sub></p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/Arfat9715/pip-menu"><img src="https://raw.githubusercontent.com/Arfat9715/pip-menu/main/docs/images/pipmenu-demo.svg" width="100%" alt="PIP MENU, a Liquid Glass desktop right-click menu for Windows"/></a>
+      <a href="https://github.com/Arfat9715/pip-menu"><img src="https://raw.githubusercontent.com/Arfat9715/Arfat9715/main/assets/pip-menu-card.gif" width="100%" alt="PIP MENU, a Liquid Glass desktop right-click menu for Windows"/></a>
       <h3><a href="https://github.com/Arfat9715/pip-menu">PIP MENU</a></h3>
       <p>A Liquid Glass replacement for the Windows desktop right-click menu. Floating glass islands with live search, quick tiles, pinned apps, wallpaper tools and system actions. <a href="https://github.com/Arfat9715/pip-menu/releases/latest">Download</a></p>
       <p><sub><b>Rust</b> · Windows · Liquid Glass / glassmorphism · GPL-3.0</sub></p>
@@ -40,7 +40,7 @@ My open-source work is desktop software for Windows and a media player for every
       <a href="https://github.com/Arfat9715/evp-media-ios"><img src="https://raw.githubusercontent.com/Arfat9715/evp-media-ios/main/docs/demo.gif" width="100%" alt="EVP Media for iPhone, a Liquid Glass video player for iPhone"/></a>
       <h3><a href="https://github.com/Arfat9715/evp-media-ios">EVP Media for iPhone</a></h3>
       <p>A free, open-source Liquid Glass video player for iPhone. Plays every format with dual-audio and subtitle control, gestures, and a library that finds all your videos automatically. <a href="https://github.com/Arfat9715/evp-media-ios/releases/tag/v0.03">Download v0.03</a></p>
-      <p><sub><b>Swift / SwiftUI</b> · iPhone · Liquid Glass · GPL-3.0</sub></p>     </td>     <td width="33%" valign="top">       <a href="https://github.com/Arfat9715/evp-media-android"><img src="https://raw.githubusercontent.com/Arfat9715/evp-media-android/main/docs/evp-media-android-header.gif" width="100%" alt="EVP Media for Android, a free open-source media player"/></a>       <h3><a href="https://github.com/Arfat9715/evp-media-android">EVP Media for Android</a></h3>       <p>A free, open-source media player for Android. Every format, dual audio and subtitles, with no ads and no tracking. <a href="https://github.com/Arfat9715/evp-media-android/releases/download/v0.04.1/EVP-Media-Android.apk">Download</a>.</p>       <p><sub><b>Android</b> · Android 8.0+ · libVLC · GPL-3.0</sub></p>
+      <p><sub><b>Swift / SwiftUI</b> · iPhone · Liquid Glass · GPL-3.0</sub></p>     </td>     <td width="33%" valign="top">       <a href="https://github.com/Arfat9715/evp-media-android"><img src="https://raw.githubusercontent.com/Arfat9715/evp-media-android/main/docs/evp-media-android-header.gif" width="100%" alt="EVP Media for Android, a free open-source media player"/></a>       <h3><a href="https://github.com/Arfat9715/evp-media-android">EVP Media for Android</a></h3>       <p>A free, open-source media player for Android. Every format, dual audio and subtitles, with no ads and no tracking. <a href="https://github.com/Arfat9715/evp-media-android/releases/download/v0.04.1/EVP-Media-Android.apk">Download</a>.</p>       <p><sub><b>Android</b> · Android 8.0+ · libVLC · GPL-3.0</sub></p></td><td width="33%" valign="top"><a href="https://github.com/Arfat9715/pip-click"><img src="https://raw.githubusercontent.com/Arfat9715/Arfat9715/main/assets/pip-click-card.gif" width="100%" alt="PIP CLICK, a free open-source AI computer-use agent for Windows"/></a><h3><a href="https://github.com/Arfat9715/pip-click">PIP CLICK</a></h3><p>A free open-source AI computer-use agent for Windows. Control your desktop by voice or text from a Liquid Glass floating dock, with fast accurate clicking, multiple AI APIs with failover, self-training local memory, and a smart permission gate. <a href="https://github.com/Arfat9715/pip-click/releases/latest">Download</a></p><p><sub><b>Electron</b> · Windows · Liquid Glass / glassmorphism · GPL-3.0</sub></p></td></tr><tr><td width="33%" valign="top"><a href="https://github.com/Arfat9715/lumo-browser"><img src="https://raw.githubusercontent.com/Arfat9715/Arfat9715/main/assets/lumo-browser-card.gif" width="100%" alt="Lumo Browser, an AI-agent web browser for Windows"/></a><h3><a href="https://github.com/Arfat9715/lumo-browser">Lumo Browser</a></h3><p>An AI-agent web browser built on Chromium for Windows, with ad blocking, a Tor (Dark Web Access) window, VPN config import, torrent and parallel downloads, and Chrome/Edge extension support.</p><p><sub><b>Chromium</b> · Windows · AI agent · AGPL-3.0</sub></p>
     </td>
   </tr>
 </table>
